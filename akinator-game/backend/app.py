@@ -20,6 +20,17 @@ CORS(app, resources={r"/api/*": {"origins": cors_origins}})
 engine = GameEngine()
 
 
+@app.get("/")
+def index():
+    return jsonify(
+        {
+            "status": "ok",
+            "message": "Akinator – Guess the Famous Person API is running.",
+            "health": "/api/health",
+        }
+    ), 200
+
+
 @app.get("/api/health")
 def health_check():
     return jsonify({"status": "ok", "total_personalities": len(engine.dataset)}), 200

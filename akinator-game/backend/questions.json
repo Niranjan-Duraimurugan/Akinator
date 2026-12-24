@@ -1,0 +1,82 @@
+[
+  {
+    "id": "q_male",
+    "text": "Is the person male?",
+    "category": "Personal"
+  },
+  {
+    "id": "q_female",
+    "text": "Is the person female?",
+    "category": "Personal"
+  },
+  {
+    "id": "q_indian",
+    "text": "Is the person Indian?",
+    "category": "Nationality"
+  },
+  {
+    "id": "q_american",
+    "text": "Is the person American?",
+    "category": "Nationality"
+  },
+  {
+    "id": "q_british",
+    "text": "Is the person British?",
+    "category": "Nationality"
+  },
+  {
+    "id": "q_actor",
+    "text": "Is the person an actor?",
+    "category": "Profession"
+  },
+  {
+    "id": "q_sportsperson",
+    "text": "Is the person a sportsperson?",
+    "category": "Profession"
+  },
+  {
+    "id": "q_politician",
+    "text": "Is the person a politician?",
+    "category": "Profession"
+  },
+  {
+    "id": "q_entrepreneur",
+    "text": "Is the person an entrepreneur?",
+    "category": "Profession"
+  },
+  {
+    "id": "q_scientist",
+    "text": "Is the person a scientist?",
+    "category": "Profession"
+  },
+  {
+    "id": "q_movies",
+    "text": "Is the person famous for movies?",
+    "category": "Industry"
+  },
+  {
+    "id": "q_cricket",
+    "text": "Is the person associated with cricket?",
+    "category": "Sports"
+  },
+  {
+    "id": "q_football",
+    "text": "Is the person associated with football?",
+    "category": "Sports"
+  },
+  {
+    "id": "q_entertainment",
+    "text": "Is the person from the entertainment industry?",
+    "category": "Industry"
+  },
+  {
+    "id": "q_tech",
+    "text": "Is the person from the technology industry?",
+    "category": "Industry"
+  },
+  {
+    "id": "q_international",
+    "text": "Is the person internationally famous?",
+    "category": "Fame"
+  }
+]
